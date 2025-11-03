@@ -14,6 +14,7 @@ namespace TeamGreetingApp
             Console.WriteLine("Saludos del equipo:");
 
             Console.WriteLine("1. Gerardo: Hola a todos!");
+            Console.WriteLine("2. Adrian: Hola a todos!");
             // Los demás saludos se agregarán por cada integrante
 
             Console.WriteLine("-----------------------------------------------------------");
