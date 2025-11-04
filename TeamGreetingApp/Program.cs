@@ -16,6 +16,9 @@ namespace TeamGreetingApp
             Console.WriteLine("1. Gerardo: Hola a todos!");
             // Los demás saludos se agregarán por cada integrante
 
+            //Saludos de Dante
+            Console.WriteLine("2. Dante: Hola a todos, ponganse a chambear!")
+
             Console.WriteLine("-----------------------------------------------------------");
             Console.WriteLine("Fin del programa.");
         }
